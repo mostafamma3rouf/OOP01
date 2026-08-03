@@ -1,4 +1,6 @@
-﻿namespace OOP_01
+﻿using Microsoft.VisualBasic.FileIO;
+
+namespace OOP_01
 {
     internal class Program
     {
@@ -45,6 +47,47 @@
 
             #endregion
 
+            #endregion
+
+            #region Part 02: Practical
+            #region Smart Delivery Management System
+            #region 1)
+            //Console.WriteLine("\t\tSmart Delivery Management System: \t\t");
+            //string c , st;
+            //int bdnum;
+            //bool IsParsed;
+            //do
+            //{
+            //    Console.Write("Enter the city: ");
+            //    c = Console.ReadLine().Trim();
+            //} while (string.IsNullOrEmpty(c));
+
+            //do
+            //{
+            //    Console.Write("Enter the street: ");
+            //    st = Console.ReadLine().Trim();
+            //} while (string.IsNullOrEmpty(st));
+
+            //do
+            //{
+            //    Console.Write("Enter the buildnumber: ");
+            //    IsParsed = int.TryParse(Console.ReadLine(), out bdnum);
+            //} while (!IsParsed || bdnum < 0);
+
+            //DeliveryAddress DA = new DeliveryAddress(c, st, bdnum);
+
+            //Console.Clear();
+            //Console.WriteLine(DA.GetFullAddress(DA));
+
+            //DeliveryAddress DA1 = new DeliveryAddress();
+            //DA1 = DA;
+            //DA1.City = "New City";
+            //DA1.Street = "New Street";
+            //DA1.BuildNumber = 9;
+            //Console.WriteLine(DA1.GetFullAddress(DA1));
+
+            #endregion
+            #endregion
             #endregion
         }
     }

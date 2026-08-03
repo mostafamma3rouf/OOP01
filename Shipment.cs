@@ -68,5 +68,15 @@ namespace OOP_01
                 return _deliveryfee + _weight * 5;
             }
         }
+
+        // Add constructor overloading to Shipment
+        public Shipment(string trackingCode, string description, double weight, double deliveryFee, DeliveryAddress destination)
+        {
+            _trackingcode = trackingCode;
+            _description = description;
+            _weight = weight;
+            _deliveryfee = deliveryFee;
+            Destination = destination;
+        }
     }
 }

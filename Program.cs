@@ -89,10 +89,12 @@ namespace OOP_01
             #endregion
 
             #region 2)
+            
+            #endregion
+            #endregion
+            #endregion
 
-            #endregion
-            #endregion
-            #endregion
+            // للاسف معرفتش اكمل البرنامج لان فيه حاجات وقف قدامي ومعرفتش اوصلها
         }
     }
 }
